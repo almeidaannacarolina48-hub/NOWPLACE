@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NowPlace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span>now</span>place
+        </div>
+        <div class="header-location">
+            <span>●</span>
+            <p id="headerLocation">localizando...</p>
+        </div>
+    </header>
+    <main>
+        <section class="welcome">
+            <div>
+                <h1>
+                    Registre seus momentos
+                </h1>
+                <p class="welcome-text">
+                    Registre seu momento atual e
+                    descubra lugares.
+                </p>
+            </div>
+        </section>
+        <section class="create-section">
+            <div class="section-heading">
+                <div>
+                    <p class="mini-title">SEU MOMENTO</p>
+                    <h2>
+                        Criar um Now
+                    </h2>
+                </div>
+                <div class="step">
+                    <span id="stepNumber">01</span>/02
+                </div>
+            </div>
+            <div class="camera-area">
+                <div class="camera">
+                    <video
+                        id="video"
+                        autoplay
+                        playsinline>
+                    </video>
+                    <div
+                        id="cameraPlaceholder"
+                        class="camera-placeholder">
+                        <div class="camera-symbol">
+                            ♡
+                        </div>
+                        <p>
+                            Sua câmera aparecerá aqui
+                        </p>
+                    </div>
+                </div>
+                <div class="camera-info">
+                    <div>
+                        <p id="cameraTitle">
+                            Primeiro, mostre o lugar
+                        </p>
+                        <span id="cameraDescription">
+                            Tire uma foto do ambiente
+                        </span>
+                    </div>
+                    <button
+                        id="captureButton"
+                        class="capture"
+                        disabled>
+                        ●
+                    </button>
+                </div>
+                <div class="camera-actions">
+                    <button
+                        id="startCamera"
+                        class="main-button">
+                        Abrir câmera
+                    </button>
+                    <button
+                        id="stopCamera"
+                        class="outline-button"
+                        disabled>
+                        Fechar
+                    </button>
+                </div>
+            </div>
+            <div class="photos-container">
+                <div class="photo-title">
+                    <div>
+                        <p class="mini-title">
+                            SUAS FOTOS
+                        </p>
+                        <h3>
+                            Seu Now
+                        </h3>
+                    </div>
+                    <button id="resetButton">
+                        Refazer
+                    </button>
+                </div>
+                <div class="photos">
+                    <div
+                        id="environment"
+                        class="photo empty"
+                        draggable="true">
+                        <div>
+                            <span>01</span>
+                            <p>Ambiente</p>
+                        </div>
+                    </div>
+                    <div
+                        id="selfie"
+                        class="photo empty"
+                        draggable="true">
+                        <div>
+                            <span>02</span>
+                            <p>Selfie</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="location">
+                <div class="location-icon">
+                    ♧
+                </div>
+                <div class="location-text">
+                    <p>
+                        VOCÊ ESTÁ AQUI
+                    </p>
+                    <h3 id="locationName">
+                        Encontrando localização...
+                    </h3>
+                    <span id="coordinates">
+                        Aguarde o GPS
+                    </span>
+                </div>
+                <div class="location-check">
+                    ✓
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
